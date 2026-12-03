@@ -5,7 +5,7 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMOVEIS</ContactName>
-      <PublishDate>2026-12-01T22:21:31</PublishDate>
+      <PublishDate>2026-12-02T22:21:38</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
     <Listing>
@@ -1838,18 +1838,18 @@ Imóvel pronto para atender suas necessidades com conforto, praticidade e segura
 
 Detalhes do imóvel:
 - 2 quartos com armários planejados
-- Suíte principal com cama casal, TV. 
+- Suíte principal com cama casal, TV, ar condicionado 
 - Banheiro social 
-- Sala mobiliada 
+- Sala mobiliada, sacada vista para rua. 
 - Cozinha com armários planejados  
 - Área de serviço ampla, com armários 
 - 1 vagas de garagem 
 
 Diferenciais do condomínio/bairro:
 Segurança 24h
-Área de lazer: salão de festa 
+Área de lazer: salão de festa, playground 
 
-Localização estratégica: Próximo Buriti Shopping 
+Localização estratégica: Próximo Buriti Shopping, avenida Rio Verde, Supermercado Store. 
 
 Ideal para:
 [Casal, e família]
@@ -1871,9 +1871,13 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
         <Iptu currency="BRL" period="Yearly">40</Iptu>
         <Features>
           <Feature>Cooling</Feature>
+          <Feature>Elevator</Feature>
           <Feature>Furnished</Feature>
+          <Feature>Garden Area</Feature>
           <Feature>Kitchen</Feature>
           <Feature>Maids Quarters</Feature>
+          <Feature>Party Room</Feature>
+          <Feature>Playground</Feature>
         </Features>
         <Warranties/>
         <RentalPrice currency="BRL" period="Monthly">3200</RentalPrice>
@@ -1894,25 +1898,31 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
       <PublicationType>STANDARD</PublicationType>
       <Title><![CDATA[Apartamento Mobiliado 2 Quartos 1 Suíte 70 m² para locação Setor Parque Amazonia Goiania]]></Title>
       <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552b9df4ff.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9bc257cf.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552d04cd3e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i6krf3F83oj_56736ac52ccfc427e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552bf62391.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552c237e3a.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552c5384d5.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552c791d16.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552ca8b9d0.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552cd4cc3d.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552d2db682.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552d7c5c63.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552da35784.jpg</Item>
+        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10663947f52.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10661fcd5da.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iR6621WwEv48Wu1989_56736ac552dd3152c.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9b96523b.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9add54c2.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9b06418e.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9b334596.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9b6b5942.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10664716525.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10662ca05ad.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106619f07d7.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10662e7544b.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10661be731b.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b1066275bf4c.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10664ecdfdb.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106641ad3ef.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b1066320c4d4.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106621b0fbc.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10661db1f5c.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b1066303861a.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106625cd5c8.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106633caf40.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10664ae8fac.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10664540cc5.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10662925397.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106623cbc38.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10664903ef6.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b10663babae0.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/i64475ok7qaE32742T_56736b106650dd315.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5673/iVfb3169252V8I1_56736ae0e9c339360.jpg</Item>
       </Media>
       <TransactionType>For Rent</TransactionType>
@@ -7768,7 +7778,7 @@ Uma ótima opção para empresas, depósitos, oficinas, galpões e outras ativid
         <Iptu currency="BRL" period="Yearly">0</Iptu>
         <Features/>
         <Warranties/>
-        <ListPrice currency="BRL">1300000</ListPrice>
+        <ListPrice currency="BRL">1250000</ListPrice>
       </Details>
       <Location displayAddress="All">
         <Address>V-08</Address>
@@ -13953,7 +13963,7 @@ Uma ótima oportunidade para clínicas, consultórios, escritórios, empresas e 
         <Iptu currency="BRL" period="Yearly">106</Iptu>
         <Features/>
         <Warranties/>
-        <ListPrice currency="BRL">1130000</ListPrice>
+        <ListPrice currency="BRL">1080000</ListPrice>
       </Details>
       <Location displayAddress="All">
         <Address>V-5</Address>
@@ -14930,56 +14940,6 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4960/ia0f8x_496068936ba4d9644.jpg</Item>
       </Media>
       <TransactionType>For Rent</TransactionType>
-    </Listing>
-    <Listing>
-      <ListingID>4954</ListingID>
-      <ContactInfo>
-        <Email>atendimento@loboimoveis.imb.br</Email>
-        <Name>LOBO IMOVEIS</Name>
-      </ContactInfo>
-      <Details>
-        <Bathrooms>0</Bathrooms>
-        <Bedrooms>0</Bedrooms>
-        <Description><![CDATA[Lote comercial 512 m², possui sala de escritório, 03 banheiros, área coberta.]]></Description>
-        <Floors>0</Floors>
-        <Garage>0</Garage>
-        <LivingArea unit="square metres">350</LivingArea>
-        <LotArea unit="square metres">512</LotArea>
-        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
-        <PropertyType>Commercial / Land Lot</PropertyType>
-        <Suites>0</Suites>
-        <UnitFloor></UnitFloor>
-        <UsageType>Commercial</UsageType>
-        <Iptu currency="BRL" period="Yearly">364</Iptu>
-        <Features/>
-        <Warranties/>
-        <ListPrice currency="BRL">1000000</ListPrice>
-      </Details>
-      <Location displayAddress="All">
-        <Address>Independência Qd.69-a</Address>
-        <City><![CDATA[Goiânia]]></City>
-        <Complement>Qd.69-A, Lt.29, Setor Aeroporto</Complement>
-        <Country abbreviation="BR">Brasil</Country>
-        <Latitude></Latitude>
-        <Longitude></Longitude>
-        <Neighborhood><![CDATA[Setor Aeroporto]]></Neighborhood>
-        <PostalCode>74070-010</PostalCode>
-        <State abbreviation="GO">Goiás</State>
-        <StreetNumber>6015</StreetNumber>
-        <Zone></Zone>
-      </Location>
-      <PublicationType>TRIPLE</PublicationType>
-      <Title><![CDATA[Lote Comercial 512 m2 Setor Aeroporto Goiânia]]></Title>
-      <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16e754405.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16efb4b8c.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16f43e093.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16ed80053.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16e9848d5.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16eb7d3f4.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/4955/ik3w2p_4955688a16f1b8b22.jpg</Item>
-      </Media>
-      <TransactionType>For Sale</TransactionType>
     </Listing>
     <Listing>
       <ListingID>4947</ListingID>
@@ -20042,7 +20002,7 @@ Localização estratégica, com grande fluxo de pessoas e veículos e fácil ace
         <Iptu currency="BRL" period="Yearly">0</Iptu>
         <Features/>
         <Warranties/>
-        <ListPrice currency="BRL">1230000</ListPrice>
+        <ListPrice currency="BRL">1180000</ListPrice>
       </Details>
       <Location displayAddress="All">
         <Address>V-06</Address>
