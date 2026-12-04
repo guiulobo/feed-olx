@@ -5,9 +5,205 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMOVEIS</ContactName>
-      <PublishDate>2026-12-03T07:40:57</PublishDate>
+      <PublishDate>2026-12-04T14:34:18</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
+    <Listing>
+      <ListingID>5743</ListingID>
+      <ContactInfo>
+        <Email>atendimento@loboimoveis.imb.br</Email>
+        <Name>LOBO IMOVEIS</Name>
+      </ContactInfo>
+      <Details>
+        <Bathrooms>0</Bathrooms>
+        <Bedrooms>0</Bedrooms>
+        <Description><![CDATA[Área para venda, Chácaras Mansões Rosas de Ouro, 21743,56 m².
+
+Imóvel pronto para atender suas necessidades com conforto, praticidade e segurança.
+
+Detalhes do imóvel:
+
+Ideal para:
+[Solteiros ou casal]
+
+Seu novo imóvel está aqui. Aproveite essa oportunidade!
+Entre em contato e agende sua visita!
+Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
+        <LivingArea unit="square metres">0</LivingArea>
+        <LotArea unit="square metres">21744</LotArea>
+        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
+        <PropertyType>Commercial / Building</PropertyType>
+        <Iptu currency="BRL" period="Yearly">0</Iptu>
+        <Features/>
+        <Warranties/>
+        <ListPrice currency="BRL">7600000</ListPrice>
+      </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <Address>Avenida Lago Azul (esquina Com Rua Clube)</Address>
+        <City><![CDATA[Goiânia]]></City>
+        <Neighborhood><![CDATA[Chácaras Mansões Rosas de Ouro]]></Neighborhood>
+        <PostalCode>74470-015</PostalCode>
+        <State abbreviation="GO">Goiás</State>
+        <StreetNumber>SN</StreetNumber>
+      </Location>
+      <PublicationType>STANDARD</PublicationType>
+      <Title><![CDATA[Área 21743,56 m² para venda, Chácaras Mansões Rosas de Ouro, Goiânia]]></Title>
+      <Media>
+        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6b62c3c4.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6b94bf5c.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6bcd00ce.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6c0d0ed6.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6c578b30.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6ca3ed43.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6ce9820f.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5744/i36m6KakeuN6QS9L_57446b12d6d3d1d44.jpg</Item>
+      </Media>
+      <TransactionType>For Sale</TransactionType>
+    </Listing>
+    <Listing>
+      <ListingID>5739</ListingID>
+      <ContactInfo>
+        <Email>atendimento@loboimoveis.imb.br</Email>
+        <Name>LOBO IMOVEIS</Name>
+      </ContactInfo>
+      <Details>
+        <Bathrooms>2</Bathrooms>
+        <Bedrooms>0</Bedrooms>
+        <Description><![CDATA[Casa para venda, Garavelo Sul I, 92 m², 1 suíte, 2 vagas de garagem.
+
+Imóvel pronto para atender suas necessidades com conforto, praticidade e segurança.
+
+Detalhes do imóvel:
+- Suíte
+- 2 vagas de garagem
+
+Ideal para:
+[Solteiros ou casal]
+
+Seu novo imóvel está aqui. Aproveite essa oportunidade!
+Entre em contato e agende sua visita!
+Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
+        <Garage>2</Garage>
+        <LivingArea unit="square metres">92</LivingArea>
+        <LotArea unit="square metres">0</LotArea>
+        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
+        <PropertyType>Residential / Home</PropertyType>
+        <Suites>1</Suites>
+        <Iptu currency="BRL" period="Yearly">0</Iptu>
+        <Features/>
+        <Warranties/>
+        <ListPrice currency="BRL">290000</ListPrice>
+      </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <Address>18</Address>
+        <City><![CDATA[Hidrolândia]]></City>
+        <Complement>quadra 25 lote 28</Complement>
+        <Latitude>-16.8669849</Latitude>
+        <Longitude>-49.2608651</Longitude>
+        <Neighborhood><![CDATA[Garavelo Sul I]]></Neighborhood>
+        <PostalCode>75344-418</PostalCode>
+        <State abbreviation="GO">Goiás</State>
+        <StreetNumber>SN</StreetNumber>
+      </Location>
+      <PublicationType>STANDARD</PublicationType>
+      <Title><![CDATA[Casa 02 quartos, 01 Suítes 92 m² para venda, Garavelo Sul I, Hidrolândia]]></Title>
+      <Media>
+        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cbad1d91c.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cbb3212cb.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cb974c8a8.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cb9cb4222.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cb92553ae.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cba08a314.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cba3a46d8.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cba6cb655.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cbaa10e53.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cbb6af582.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cbbabdd04.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5740/i136233h_57406b11cbb023c81.jpg</Item>
+      </Media>
+      <TransactionType>For Sale</TransactionType>
+    </Listing>
+    <Listing>
+      <ListingID>5738</ListingID>
+      <ContactInfo>
+        <Email>atendimento@loboimoveis.imb.br</Email>
+        <Name>LOBO IMOVEIS</Name>
+      </ContactInfo>
+      <Details>
+        <Bathrooms>2</Bathrooms>
+        <Bedrooms>2</Bedrooms>
+        <Description><![CDATA[Apartamento à venda no Parque Oeste Industrial, com 54,53 m² de área privativa, ideal para quem busca conforto, praticidade e funcionalidade no dia a dia.
+
+O imóvel conta com 2 quartos, sendo 1 suíte, sala, cozinha, área de serviço e 1 vaga de garagem.
+
+O condomínio oferece uma excelente estrutura de lazer e comodidade, com piscinas adulto e infantil, churrasqueiras, salão de festas, espaço gourmet, academia, mercado 24 horas, quadra poliesportiva e portaria 24 horas.
+
+A localização proporciona fácil acesso pela GO-060, sentido Guapó e Rio Verde, além de estar próximo aos bairros Vila Canaã, Cidade Jardim e Bairro Goiá.
+
+Uma ótima opção para estudantes universitários, pessoas que estudam ou trabalham nas proximidades e também para quem busca um ponto de apoio em Goiânia.
+
+Aceita financiamento!
+
+Entre em contato e agende sua visita!]]></Description>
+        <Garage>1</Garage>
+        <LivingArea unit="square metres">55</LivingArea>
+        <LotArea unit="square metres">0</LotArea>
+        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <Suites>1</Suites>
+        <Iptu currency="BRL" period="Yearly">0</Iptu>
+        <Features>
+          <Feature>Balcony</Feature>
+          <Feature>Cooling</Feature>
+          <Feature>Gourmet Area</Feature>
+          <Feature>Maids Quarters</Feature>
+        </Features>
+        <Warranties/>
+        <ListPrice currency="BRL">330000</ListPrice>
+      </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <Address>Esmalte</Address>
+        <City><![CDATA[Goiânia]]></City>
+        <Complement>apto 908</Complement>
+        <Neighborhood><![CDATA[Parque Oeste Industrial]]></Neighborhood>
+        <PostalCode>74375-560</PostalCode>
+        <State abbreviation="GO">Goiás</State>
+        <StreetNumber>SN</StreetNumber>
+      </Location>
+      <PublicationType>STANDARD</PublicationType>
+      <Title><![CDATA[Apartamento 54m² 02 Quartos 01 Suíte Condomínio Harmonia Parque Oeste Industrial Goiânia]]></Title>
+      <Media>
+        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c07da4e9.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c1309e05.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117bf94095e.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117be7166af.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c04b5e6e.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117bf26f94a.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117bfd74c26.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c016eed6.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c0b4e54b.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c0f33df9.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117bdfc56df.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c16c249f.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c1a3eaf9.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c1d69c54.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c2237af3.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c25e09ba.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c29b52fa.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c2d91b7f.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c3205ac5.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c3624893.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c3a713ff.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c3ec1a1f.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c42edf60.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c46da5f9.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5739/i6gPa3A41NcibE28m_57396b117c4bab21b.jpg</Item>
+      </Media>
+      <TransactionType>For Sale</TransactionType>
+    </Listing>
     <Listing>
       <ListingID>5730</ListingID>
       <ContactInfo>
@@ -1822,7 +2018,7 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
           <Feature>Playground</Feature>
         </Features>
         <Warranties/>
-        <RentalPrice currency="BRL" period="Monthly">3200</RentalPrice>
+        <RentalPrice currency="BRL" period="Monthly">3000</RentalPrice>
       </Details>
       <Location displayAddress="All">
         <Country abbreviation="BR">Brasil</Country>
@@ -19070,67 +19266,6 @@ Fácil acesso à importantes vias e rodovias, garantindo a conveniência logíst
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2526/i1KV4617a8S768x7E_25266a32f278738a9.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2526/i1KV4617a8S768x7E_25266a32f27c4f2be.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2526/i1KV4617a8S768x7E_25266a32f28071d5e.jpg</Item>
-      </Media>
-      <TransactionType>For Rent</TransactionType>
-    </Listing>
-    <Listing>
-      <ListingID>2525</ListingID>
-      <ContactInfo>
-        <Email>atendimento@loboimoveis.imb.br</Email>
-        <Name>LOBO IMOVEIS</Name>
-      </ContactInfo>
-      <Details>
-        <Bathrooms>2</Bathrooms>
-        <Bedrooms>1</Bedrooms>
-        <Description><![CDATA[Imóvel pronto para atender suas necessidades com conforto, praticidade e segurança.
-
-Detalhes do imóvel:
--1 Quarto
--1 Suíte
--1 Banheiro Social
--Cozinha
--Sala 
--Área de serviço 
--1 Vaga de garagem (moto) 
-
-Seu novo imóvel está aqui. Aproveite essa oportunidade!
-Entre em contato e agende sua visita!
-Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
-        <LivingArea unit="square metres">45</LivingArea>
-        <LotArea unit="square metres">360</LotArea>
-        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
-        <PropertyType>Residential / Home</PropertyType>
-        <Suites>1</Suites>
-        <Iptu currency="BRL" period="Yearly">100</Iptu>
-        <Features/>
-        <Warranties/>
-        <RentalPrice currency="BRL" period="Monthly">1250</RentalPrice>
-      </Details>
-      <Location displayAddress="All">
-        <Address>Praça 23</Address>
-        <City><![CDATA[Goiânia]]></City>
-        <Complement>Casa 05</Complement>
-        <Country abbreviation="BR">Brasil</Country>
-        <Latitude>-16.6884628</Latitude>
-        <Longitude>-49.2549893</Longitude>
-        <Neighborhood><![CDATA[Setor Sul]]></Neighborhood>
-        <PostalCode>74093-060</PostalCode>
-        <State abbreviation="GO">Goiás</State>
-        <StreetNumber>40</StreetNumber>
-      </Location>
-      <PublicationType>STANDARD</PublicationType>
-      <Title><![CDATA[Casa 01 Quarto, 45m² Setor Sul]]></Title>
-      <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc6a3bef21.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc6910a30a.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc6a18fab6.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc69b97251.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc697bd416.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc693351e1.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc69995873.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc6a60c9d4.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc69594eb5.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/2525/iJ6A176Rq3OtL_25256b0dc69dbfa27.jpg</Item>
       </Media>
       <TransactionType>For Rent</TransactionType>
     </Listing>
