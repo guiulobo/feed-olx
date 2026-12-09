@@ -5,7 +5,7 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMOVEIS</ContactName>
-      <PublishDate>2026-12-08T22:21:35</PublishDate>
+      <PublishDate>2026-12-09T19:58:41</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
     <Listing>
@@ -1822,6 +1822,7 @@ Telefone: 62 3018-2500 | WhatsApp: 62 99831.0020]]></Description>
         <Iptu currency="BRL" period="Yearly">75</Iptu>
         <Features>
           <Feature>Balcony</Feature>
+          <Feature>BBQ</Feature>
           <Feature>Fenced Yard</Feature>
           <Feature>Game room</Feature>
           <Feature>Garden Area</Feature>
@@ -1857,8 +1858,8 @@ Telefone: 62 3018-2500 | WhatsApp: 62 99831.0020]]></Description>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i7d9D_56936ae1d1abdecf0.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eeead2b6a.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eeb434181.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eec462338.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17ee5a8dd59.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eec462338.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eedfefb8c.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i7d9D_56936ae1d193ca342.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i7d9D_56936ae1d1a1b0c98.jpg</Item>

@@ -5,7 +5,7 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMOVEIS</ContactName>
-      <PublishDate>2026-12-08T17:56:46</PublishDate>
+      <PublishDate>2026-12-09T19:58:46</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
     <Listing>
@@ -1666,6 +1666,7 @@ Telefone: 62 3018-2500 | WhatsApp: 62 99831.0020]]></Description>
         <Iptu currency="BRL" period="Yearly">75</Iptu>
         <Features>
           <Feature>Balcony</Feature>
+          <Feature>BBQ</Feature>
           <Feature>Controlled Access</Feature>
           <Feature>Elevator</Feature>
           <Feature>Fenced Yard</Feature>
@@ -1702,8 +1703,8 @@ Telefone: 62 3018-2500 | WhatsApp: 62 99831.0020]]></Description>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i7d9D_56936ae1d1abdecf0.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eeead2b6a.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eeb434181.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eec462338.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17ee5a8dd59.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eec462338.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i795KEj2cq3G371Lg2m_56936b17eedfefb8c.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i7d9D_56936ae1d193ca342.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5693/i7d9D_56936ae1d1a1b0c98.jpg</Item>
@@ -10826,72 +10827,6 @@ Agende uma visita e conheça de perto tudo o que este imóvel exclusivo pode ofe
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5279/i7EHm1i496_52796997141861185.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5279/i7EHm1i496_52796997141cc1784.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5279/i7EHm1i496_52796997142603b4d.jpg</Item>
-      </Media>
-      <TransactionType>For Sale</TransactionType>
-    </Listing>
-    <Listing>
-      <ListingID>5219</ListingID>
-      <ContactInfo>
-        <Email>atendimento@loboimoveis.imb.br</Email>
-        <Name>LOBO IMOVEIS</Name>
-      </ContactInfo>
-      <Details>
-        <Bathrooms>2</Bathrooms>
-        <Bedrooms>3</Bedrooms>
-        <Description><![CDATA[Apartamento de 114m² com 3 quartos, sendo 1 suíte todos com armários,, ideal para quem busca conforto e praticidade. O imóvel conta com sala de estar, sala de jantar e sala de TV, além de banheiro social. Cozinha individualizada e banheiros com armários, dependência completa de empregada e 1 vaga de garagem. 
-
-O condomínio oferece salão de festas, espaço gourmet e playground, além de ter a água já inclusa na taxa condominial.
-
-Localizado no Edifício Itapuã, no Setor Marista, é uma excelente oportunidade para quem deseja morar bem, em uma das regiões mais valorizadas da cidade. Agende sua visita e venha conhecer seu novo lar!]]></Description>
-        <Garage>1</Garage>
-        <LivingArea unit="square metres">114</LivingArea>
-        <LotArea unit="square metres">0</LotArea>
-        <PropertyAdministrationFee currency="BRL">900</PropertyAdministrationFee>
-        <PropertyType>Residential / Apartment</PropertyType>
-        <Suites>1</Suites>
-        <UnitFloor>3</UnitFloor>
-        <Iptu currency="BRL" period="Yearly">0</Iptu>
-        <Features>
-          <Feature>Elevator</Feature>
-          <Feature>Kitchen</Feature>
-          <Feature>Maids Quarters</Feature>
-          <Feature>Party Room</Feature>
-          <Feature>Playground</Feature>
-        </Features>
-        <Warranties/>
-        <ListPrice currency="BRL">370000</ListPrice>
-      </Details>
-      <Location displayAddress="All">
-        <Address>90</Address>
-        <City><![CDATA[Goiânia]]></City>
-        <Complement>Apt 303</Complement>
-        <Country abbreviation="BR">Brasil</Country>
-        <Neighborhood><![CDATA[Setor Marista]]></Neighborhood>
-        <PostalCode>74180-015</PostalCode>
-        <State abbreviation="GO">Goiás</State>
-        <StreetNumber>790</StreetNumber>
-      </Location>
-      <PublicationType>STANDARD</PublicationType>
-      <Title><![CDATA[Apartamento 114m² 3 Quartos 1 Suíte Armários Edifício Itapuã Setor Marista Goiânia]]></Title>
-      <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19c37bbb1.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19bf2e1a8.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19bb170e6.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19acb7c65.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19b7023e6.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19b1b9a6c.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19bd11e5d.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19c5dcb29.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19cd696c4.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19c145633.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19af514c3.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19c82c89b.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19b8f1b33.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19b4ac91e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19cf88a62.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19ca8c870.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19d4be29f.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5220/io6s3l_5220698e19d248303.jpg</Item>
       </Media>
       <TransactionType>For Sale</TransactionType>
     </Listing>
