@@ -5,9 +5,72 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMOVEIS</ContactName>
-      <PublishDate>2026-12-10T21:56:41</PublishDate>
+      <PublishDate>2026-12-11T22:01:22</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
+    <Listing>
+      <ListingID>5747</ListingID>
+      <ContactInfo>
+        <Email>atendimento@loboimoveis.imb.br</Email>
+        <Name>LOBO IMOVEIS</Name>
+      </ContactInfo>
+      <Details>
+        <Bathrooms>0</Bathrooms>
+        <Bedrooms>0</Bedrooms>
+        <Description><![CDATA[Galpão para locação, Vila Mauá, 635 m².
+
+Imóvel pronto para atender suas necessidades com conforto, praticidade e segurança.
+
+Detalhes do imóvel:
+
+Ideal para:
+[Solteiros ou casal]
+
+Seu novo imóvel está aqui. Aproveite essa oportunidade!
+Entre em contato e agende sua visita!
+Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
+        <LivingArea unit="square metres">635</LivingArea>
+        <LotArea unit="square metres">635</LotArea>
+        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
+        <PropertyType>Commercial / Industrial</PropertyType>
+        <Iptu currency="BRL" period="Yearly">0</Iptu>
+        <Features/>
+        <Warranties/>
+        <RentalPrice currency="BRL" period="Monthly">2500</RentalPrice>
+      </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <Address>Avenida General Couto Magalhães</Address>
+        <City><![CDATA[Goiânia]]></City>
+        <Complement>quadra 14 lote 02</Complement>
+        <Neighborhood><![CDATA[Vila Mauá]]></Neighborhood>
+        <PostalCode>74323-240</PostalCode>
+        <State abbreviation="GO">Goiás</State>
+        <StreetNumber>SN</StreetNumber>
+      </Location>
+      <PublicationType>STANDARD</PublicationType>
+      <Title><![CDATA[Galpão 635 m² para locação, Vila Mauá, Goiânia]]></Title>
+      <Media>
+        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33c46d371.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33d3df292.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33d8d9d6e.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33de68479.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33e27dbf0.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33e6e1514.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33eb13611.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33ef88428.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33f399b34.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33f7c2935.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c33fc029d8.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c34004f5b2.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c340458e95.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c34079ceee.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c340badd66.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c3410029d1.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5748/irbb4u51_57486b1c34142afe3.jpg</Item>
+      </Media>
+      <TransactionType>For Rent</TransactionType>
+    </Listing>
     <Listing>
       <ListingID>5746</ListingID>
       <ContactInfo>
@@ -51,11 +114,9 @@ Entre em contato conosco e agende sua visita!]]></Description>
       <Media>
         <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c4a9204f.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c4e288be.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c5173ef3.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c5575c30.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c58c1f86.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c5cd9f24.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c6011ed5.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c640bbcf.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c6777c30.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5747/iZjvN78pgfxw_57476b184c6b499d2.jpg</Item>
@@ -20291,7 +20352,7 @@ Montamos seu processo de financiamento sem custo .]]></Description>
           <Feature>Pool</Feature>
         </Features>
         <Warranties/>
-        <ListPrice currency="BRL">600000</ListPrice>
+        <ListPrice currency="BRL">590000</ListPrice>
       </Details>
       <Location displayAddress="All">
         <Address>Cv 15</Address>
