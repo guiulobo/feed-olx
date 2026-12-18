@@ -5,7 +5,7 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMÓVEIS</ContactName>
-      <PublishDate>2026-12-17T20:20:14</PublishDate>
+      <PublishDate>2026-12-18T20:20:03</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
     <Listing>
@@ -1137,7 +1137,7 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
         <Iptu currency="BRL" period="Yearly">667</Iptu>
         <Features/>
         <Warranties/>
-        <RentalPrice currency="BRL" period="Monthly">35000</RentalPrice>
+        <RentalPrice currency="BRL" period="Monthly">24900</RentalPrice>
       </Details>
       <Location displayAddress="All">
         <Country abbreviation="BR">Brasil</Country>
@@ -8990,7 +8990,7 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.0020]]></Description>
           <Feature>Kitchen</Feature>
         </Features>
         <Warranties/>
-        <RentalPrice currency="BRL" period="Monthly">2800</RentalPrice>
+        <RentalPrice currency="BRL" period="Monthly">2700</RentalPrice>
       </Details>
       <Location displayAddress="All">
         <Address>T-27</Address>
@@ -11352,46 +11352,6 @@ Um ótimo lugar para se viver, unindo espaço, funcionalidade e excelente locali
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b850472c1a6.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b8505091112.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b8504d3d537.jpg</Item>
-      </Media>
-      <TransactionType>For Sale</TransactionType>
-    </Listing>
-    <Listing>
-      <ListingID>5177</ListingID>
-      <ContactInfo>
-        <Email>atendimento@loboimoveis.imb.br</Email>
-        <Name>LOBO IMOVEIS</Name>
-      </ContactInfo>
-      <Details>
-        <Bathrooms>0</Bathrooms>
-        <Bedrooms>0</Bedrooms>
-        <Description><![CDATA[Chácara com área total de 3.797 m², sendo 35 metros de frente, 107 metros do lado esquerdo e 110 metros do lado direito, com córrego nos fundos, localizada dentro da cidade, no bairro Colonial Sul, em Aparecida de Goiânia.]]></Description>
-        <LivingArea unit="square metres">0</LivingArea>
-        <LotArea unit="square metres">3797</LotArea>
-        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
-        <PropertyType>Residential / Agricultural</PropertyType>
-        <Iptu currency="BRL" period="Yearly">0</Iptu>
-        <Features/>
-        <Warranties/>
-        <ListPrice currency="BRL">498000</ListPrice>
-      </Details>
-      <Location displayAddress="All">
-        <Address>do Nascente</Address>
-        <City><![CDATA[Aparecida de Goiânia]]></City>
-        <Country abbreviation="BR">Brasil</Country>
-        <Neighborhood><![CDATA[Setor Colonial Sul]]></Neighborhood>
-        <PostalCode>74958-350</PostalCode>
-        <State abbreviation="GO">Goiás</State>
-      </Location>
-      <PublicationType>STANDARD</PublicationType>
-      <Title><![CDATA[Área Chácara 3.797m² Bairro Colonial Sul Aparecida de Goiânia]]></Title>
-      <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/i3C1993F9nA48453U3_517869669b73e871c.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/ip7p9f_517869669af830536.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/iB9V17bLH58C34l_51786ad8cd4f1c8ed.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/iB9V17bLH58C34l_51786ad8cd53ccc75.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/iB9V17bLH58C34l_51786ad8cd57ecae2.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/iB9V17bLH58C34l_51786ad8cd5a3617a.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5178/iB9V17bLH58C34l_51786ad8cd6100901.jpg</Item>
       </Media>
       <TransactionType>For Sale</TransactionType>
     </Listing>
@@ -20070,101 +20030,6 @@ Agende sua visita.]]></Description>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1720/iN859v93_17206a0cab4dc93dc.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1720/iN859v93_17206a0cab51a15bd.jpg</Item>
         <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1720/iN859v93_17206a0cab56d10a9.jpg</Item>
-      </Media>
-      <TransactionType>For Sale</TransactionType>
-    </Listing>
-    <Listing>
-      <ListingID>1682</ListingID>
-      <ContactInfo>
-        <Email>atendimento@loboimoveis.imb.br</Email>
-        <Name>LOBO IMOVEIS</Name>
-      </ContactInfo>
-      <Details>
-        <Bathrooms>3</Bathrooms>
-        <Bedrooms>3</Bedrooms>
-        <Description><![CDATA[Excelente sobrado com 238,00 m² de área construída, em um terreno de 406,00 m², com arquitetura diferenciada e estilo rústico. O imóvel se destaca pelo acabamento predominante em madeira, presente no forro, vigas, portas e diversos detalhes que proporcionam charme e aconchego aos ambientes.
-
-No pavimento térreo, conta com 1 suíte com armários planejados, banheiro com box em blindex e espelho, sala de TV, ampla sala de estar com pé-direito duplo integrada à varanda, cozinha americana com armários, além de uma segunda sala de estar com lavabo, acesso ao jardim e pergolado.
-
-No pavimento superior, possui 2 quartos com suíte americana, varanda, hall íntimo e uma confortável sala de TV com sacada.
-
-A área externa oferece jardim nos fundos e garagem para até 4 veículos.
-
-Localizado no Portal do Sol Golf Clube, um dos condomínios de alto padrão mais desejados de Goiânia, o imóvel oferece segurança 24 horas, controle de acesso, ampla área verde, lago, academia, piscinas, quadras esportivas, playground, salão de festas e diversos espaços de lazer, proporcionando conforto, tranquilidade e qualidade de vida para toda a família.]]></Description>
-        <Garage>4</Garage>
-        <LivingArea unit="square metres">238</LivingArea>
-        <LotArea unit="square metres">406</LotArea>
-        <PropertyAdministrationFee currency="BRL">1100</PropertyAdministrationFee>
-        <PropertyType>Residential / Sobrado</PropertyType>
-        <Suites>3</Suites>
-        <Iptu currency="BRL" period="Yearly">0</Iptu>
-        <Features>
-          <Feature>Backyard</Feature>
-          <Feature>Maids Quarters</Feature>
-        </Features>
-        <Warranties/>
-        <ListPrice currency="BRL">1400000</ListPrice>
-      </Details>
-      <Location displayAddress="All">
-        <Address>Ggc-45</Address>
-        <City><![CDATA[Goiânia]]></City>
-        <Country abbreviation="BR">Brasil</Country>
-        <Latitude>-16.7382518</Latitude>
-        <Longitude>-49.1649319</Longitude>
-        <Neighborhood><![CDATA[Residencial Goiânia Golfe Clube]]></Neighborhood>
-        <PostalCode>74884-777</PostalCode>
-        <State abbreviation="GO">Goiás</State>
-      </Location>
-      <PublicationType>STANDARD</PublicationType>
-      <Title><![CDATA[Sobrado 406m² 3 Quartos 3 Suítes Condomínio Portal do Sol Golfe Clube Goiânia]]></Title>
-      <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec88372ed.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec85c1c2e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec8ade2b4.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec8367cb4.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec80cc398.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec7c0523f.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec7e74817.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec712ea70.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec7417858.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec76c801a.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec796bf2b.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec8da39bd.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec903ec3e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec9295287.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec94e9665.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec979ee86.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec9a3213c.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ec9d2c338.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50eca05d9db.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50eca317701.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50eca57de3f.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50eca7c513e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecc65e409.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecc3cef47.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50eccbf04ef.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecb7bf0e0.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecc1215c0.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecb52f797.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecbedb489.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecb276a69.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecacb2d2d.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecba15090.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecbc8e076.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecd0d8859.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecd386050.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecce678b0.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecd7ce093.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecf7841fa.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecdc8cd0b.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecf303771.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecf04feea.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ece1848cc.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ece6bdff0.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecea3c60b.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50eceda980e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ed05bc196.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/1682/izUC2d_16826a50ecfc42e47.jpg</Item>
       </Media>
       <TransactionType>For Sale</TransactionType>
     </Listing>
