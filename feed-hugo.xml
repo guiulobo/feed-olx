@@ -5,9 +5,70 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMÓVEIS</ContactName>
-      <PublishDate>2026-12-22T21:22:17</PublishDate>
+      <PublishDate>2026-12-23T20:56:27</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
+    <Listing>
+      <ListingID>5750</ListingID>
+      <ContactInfo>
+        <Email>atendimento@loboimoveis.imb.br</Email>
+        <Name>LOBO IMOVEIS</Name>
+      </ContactInfo>
+      <Details>
+        <Bathrooms>1</Bathrooms>
+        <Bedrooms>2</Bedrooms>
+        <Description><![CDATA[Excelente oportunidade de investimento na Vila Isaura, em Goiânia, abaixo da Avenida Leste-Oeste!
+
+Imóvel composto por 3 casas construídas em um único lote de 360 m², com 250 m² de área privativa total. Uma ótima opção para quem busca investir em imóveis para renda ou acomodar mais de uma família no mesmo terreno.
+
+Cada unidade conta com 2 quartos, banheiro social, sala, cozinha e área de serviço, oferecendo praticidade e funcionalidade para o dia a dia.
+
+A região conta com fácil acesso à Avenida Leste-Oeste e proximidade com a Avenida Bernardo Sayão, supermercados, comércios variados, escolas, pontos de ônibus e serviços essenciais, proporcionando praticidade e conveniência aos moradores.
+
+Uma excelente oportunidade para quem busca versatilidade, boa localização e potencial de renda!]]></Description>
+        <Floors>0</Floors>
+        <Garage>0</Garage>
+        <LivingArea unit="square metres">250</LivingArea>
+        <LotArea unit="square metres">360</LotArea>
+        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
+        <PropertyType>Residential / Home</PropertyType>
+        <Suites>0</Suites>
+        <UnitFloor></UnitFloor>
+        <UsageType>Residential</UsageType>
+        <Iptu currency="BRL" period="Yearly">0</Iptu>
+        <Features/>
+        <Warranties/>
+        <ListPrice currency="BRL">330000</ListPrice>
+      </Details>
+      <Location displayAddress="All">
+        <Address>18</Address>
+        <City><![CDATA[Goiânia]]></City>
+        <Complement>quadra F lote 18</Complement>
+        <Country abbreviation="BR">Brasil</Country>
+        <Latitude></Latitude>
+        <Longitude></Longitude>
+        <Neighborhood><![CDATA[Vila Isaura]]></Neighborhood>
+        <PostalCode>74553-240</PostalCode>
+        <State abbreviation="GO">Goiás</State>
+        <StreetNumber>SN</StreetNumber>
+        <Zone></Zone>
+      </Location>
+      <PublicationType>STANDARD</PublicationType>
+      <Title><![CDATA[3 Casas em Lote de 360 m² para venda Vila Isaura Goiânia]]></Title>
+      <Media>
+        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0c29fd08.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0bbac464.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/i37hC753621PK8775M_57516b2c191f35ec0.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/i37hC753621PK8775M_57516b2c192235f3a.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0c69af52.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0cad81b1.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0d006195.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0d42024b.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0d7e96ff.jpg</Item>
+        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5751/iU7q19fr6Zk94_57516b2bf0db5e858.jpg</Item>
+      </Media>
+      <TransactionType>For Sale</TransactionType>
+    </Listing>
     <Listing>
       <ListingID>5749</ListingID>
       <ContactInfo>
