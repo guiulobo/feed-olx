@@ -5,7 +5,7 @@
       <Provider>Vista</Provider>
       <Email>portais@vistasoft.com.br</Email>
       <ContactName>LOBO IMÓVEIS</ContactName>
-      <PublishDate>2026-12-29T21:22:13</PublishDate>
+      <PublishDate>2026-12-30T21:22:16</PublishDate>
       <Telephone>48-3220 0962</Telephone>
     </Header>
     <Listing>
@@ -12034,95 +12034,6 @@ Entre em contato e agende sua visita.]]></Description>
       <TransactionType>For Sale</TransactionType>
     </Listing>
     <Listing>
-      <ListingID>5179</ListingID>
-      <ContactInfo>
-        <Email>atendimento@loboimoveis.imb.br</Email>
-        <Name>LOBO IMOVEIS</Name>
-      </ContactInfo>
-      <Details>
-        <Bathrooms>5</Bathrooms>
-        <Bedrooms>4</Bedrooms>
-        <Description><![CDATA[Sobrado com 300m² de área construída, em um amplo lote de 521,50m², localizado no bairro Nova Suíça, a poucos metros da Praça Dona Irene Machado. A região é tranquila, valorizada e conta com fácil acesso a padarias, supermercados, clínicas e escolas.
-
-No piso inferior, o imóvel dispõe de sala para três ambientes, escritório, lavabo e cozinha com armários. Possui ainda área de serviço, despensa e banheiro de serviço. A área externa é um grande destaque, com varanda gourmet com churrasqueira, quintal imenso e um amplo canil, ideal para quem valoriza espaço e lazer.
-
-No piso superior, há um hall íntimo que dá acesso a quatro quartos, sendo duas suítes, além de um banheiro social, garantindo conforto e privacidade para toda a família.
-
-Um ótimo lugar para se viver, unindo espaço, funcionalidade e excelente localização. Agende a sua visita e venha conhecer.]]></Description>
-        <Floors>0</Floors>
-        <Garage>0</Garage>
-        <LivingArea unit="square metres">300</LivingArea>
-        <LotArea unit="square metres">522</LotArea>
-        <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
-        <PropertyType>Residential / Sobrado</PropertyType>
-        <Suites>2</Suites>
-        <UnitFloor></UnitFloor>
-        <UsageType>Residential</UsageType>
-        <Iptu currency="BRL" period="Yearly">0</Iptu>
-        <Features>
-          <Feature>Backyard</Feature>
-          <Feature>BBQ</Feature>
-          <Feature>Kitchen</Feature>
-          <Feature>Maids Quarters</Feature>
-        </Features>
-        <Warranties/>
-        <ListPrice currency="BRL">1400000</ListPrice>
-      </Details>
-      <Location displayAddress="All">
-        <Address>C 235</Address>
-        <City><![CDATA[Goiânia]]></City>
-        <Complement></Complement>
-        <Country abbreviation="BR">Brasil</Country>
-        <Latitude></Latitude>
-        <Longitude></Longitude>
-        <Neighborhood><![CDATA[Setor Nova Suiça]]></Neighborhood>
-        <PostalCode>74280-130</PostalCode>
-        <State abbreviation="GO">Goiás</State>
-        <StreetNumber>1557</StreetNumber>
-        <Zone></Zone>
-      </Location>
-      <PublicationType>PREMIUM</PublicationType>
-      <Title><![CDATA[Sobrado 300m² 4 Quartos 2 Suítes Quintal Amplo Setor Nova Suíça Goiânia]]></Title>
-      <Media>
-        <Item medium="image" caption="" primary="true">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a7178dadac.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a716e46c49.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71703ddb0.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a716bae105.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71761ef91.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a717e648ee.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71ac14764.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a719b6b8ef.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71b117b67.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71a41ce8e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71b3ac4b3.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a719890ccd.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71b60de80.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a7190a188f.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71bb22e26.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71841714d.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a7180ea416.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a717bd6e0d.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a7187d2251.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a718ab2115.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a719dcf9cf.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a718de2a18.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71933f05e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71960b66e.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71ae6aea6.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71734ad9d.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71a9583d1.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71a6c8065.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71a07067a.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/is2d1m_5180696a71b8a86c7.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b8504a08ed7.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b85043e9181.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b850472c1a6.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b8505091112.jpg</Item>
-        <Item medium="image" caption="">https://cdn.vistahost.com.br/loboimov/vista.imobi/fotos/5180/i868thvY54K9H79424X_518069b8504d3d537.jpg</Item>
-      </Media>
-      <TransactionType>For Sale</TransactionType>
-    </Listing>
-    <Listing>
       <ListingID>5171</ListingID>
       <ContactInfo>
         <Email>atendimento@loboimoveis.imb.br</Email>
@@ -20896,7 +20807,7 @@ Telefone: 62 3018.2500 | WhatsApp: 62 99831.002]]></Description>
           <Feature>Parking Garage</Feature>
         </Features>
         <Warranties/>
-        <RentalPrice currency="BRL" period="Monthly">2500</RentalPrice>
+        <RentalPrice currency="BRL" period="Monthly">2300</RentalPrice>
       </Details>
       <Location displayAddress="All">
         <Address>C-45</Address>
